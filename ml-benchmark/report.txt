@@ -1,0 +1,7 @@
+Bao cao ngan: LightGBM benchmark tren AWS r5.2xlarge (CPU)
+
+- Training time: 7.45 giay cho 1,000 cay tren 227,845 hang train (Credit Card Fraud).
+- AUC-ROC: 0.893 — muc du tot cho bai toan phan loai fraud detection.
+- Inference speed: ~1.32 ms/1 hang; ~82,241 hang/giay cho 1,000 hang.
+- So sanh voi GPU: Tren g4dn.xlarge (T4), vLLM/google/gemma-4 co cold-start lau hon nhieu (tai model vai GB) va toi uu cho LLM inference; con LightGBM tren du lieu bang (tabular) chay rat hieu qua tren CPU.
+- Ly do dung CPU thay GPU: Tai khoan AWS moi thuong bi quota 0 vCPU cho dong G/VT, yeu cau tang quota de bi tri hoan/tu choi. r5.2xlarge khong can quota dac biet, gia ~$0.504/gio tuong duong g4dn.xlarge, phu hop lam lab thay the.
