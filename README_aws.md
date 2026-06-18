@@ -111,7 +111,7 @@ Theo report, lý do chính là **quota GPU bị hạn chế trên tài khoản A
 | `ml-benchmark/report.txt` | Báo cáo ngắn tổng hợp kết quả benchmark |
 | `ml-benchmark/benchmark.py` | Script chạy benchmark LightGBM |
 | `ml-benchmark/benchmark_result.json` | File JSON chứa metrics chi tiết |
-| `terraform/main.tf` | File Terraform định nghĩa hạ tầng AWS |
+| `BENCHMARK_RUN.png` | File img chi tiết kết quả menchmark |
 
 ---
 
